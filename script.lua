@@ -2068,7 +2068,7 @@ for themeKey, themeData in pairs(Themes) do
         if NotifyGui then NotifyGui:Destroy() end
         if WatermarkGui then WatermarkGui:Destroy() end
         pcall(function()
-            loadstring(game:HttpGet("https://pastebin.com/raw/tjZXbEjf"))()
+            loadstring(game:HttpGet("https://raw.githubusercontent.com/MIDDAG229/Doors-script/refs/heads/main/script.lua"))()
         end)
     end)
 end
